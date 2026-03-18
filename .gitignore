@@ -1,0 +1,27 @@
+# Environment
+.env
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Database
+*.db
+*.db-journal
+database/*.db
+
+# VPN Keys
+clients_configs/
+*.conf
+*.key
+
+# Logs
+*.log
